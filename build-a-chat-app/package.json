@@ -1,0 +1,20 @@
+{
+  "name": "build-a-chat-app",
+  "version": "0.0.1",
+  "description": "freeCodeCamp Certification Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "ws": "8.20.0"
+  },
+  "keywords": [
+    "node",
+    "freecodecamp"
+  ],
+  "license": "MIT",
+  "type": "module"
+}
